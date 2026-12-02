@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-28T21:13:26.316Z",
+  "generatedAt": "2026-12-02T15:11:04.736Z",
   "countries": [
     {
       "countryCode": "BR",
-      "datasetVersion": "2.0.5",
+      "datasetVersion": "2.0.6",
       "schemaVersion": 1,
-      "recordCount": 26320,
-      "generatedAt": "2026-10-19T09:58:02.409Z",
-      "sizeBytes": 1092913,
-      "uncompressedBytes": 15359413,
-      "sha256": "48b750c0d01f9690812c5924ae960537e15d847963d309187e81356c06f44d4a",
+      "recordCount": 26398,
+      "generatedAt": "2026-12-02T15:09:00.507Z",
+      "sizeBytes": 1096592,
+      "uncompressedBytes": 15404363,
+      "sha256": "79fd9f29268d74d46ff737fcb47eecba640ceb2c3f231a6d4aa6c1360bac3bf8",
       "minAppSchemaVersion": 1,
-      "assetPath": "countries/br/br-v2.0.5.json.gz",
+      "assetPath": "countries/br/br-v2.0.6.json.gz",
       "bbox": [
         -33.743283000000005,
         -73.76338750000001,
@@ -24,7 +24,7 @@
           "regionCode": "AC",
           "recordCount": 74,
           "sizeBytes": 4144,
-          "sha256": "473054a03fb8dfb3232af57110ff270974633f2ac2a0bde946769d20638416ce",
+          "sha256": "6b6c11112593c0f78242055e4c959c3afb15be57c04c695d5ebb3555748e6278",
           "bbox": [
             -10.91305775,
             -73.76338750000001,
@@ -37,7 +37,7 @@
               "recordCount": 74,
               "sizeBytes": 4144,
               "uncompressedBytes": 48126,
-              "sha256": "473054a03fb8dfb3232af57110ff270974633f2ac2a0bde946769d20638416ce",
+              "sha256": "6b6c11112593c0f78242055e4c959c3afb15be57c04c695d5ebb3555748e6278",
               "bbox": [
                 -10.91305775,
                 -73.76338750000001,
@@ -49,9 +49,9 @@
         },
         {
           "regionCode": "AL",
-          "recordCount": 220,
-          "sizeBytes": 8721,
-          "sha256": "457c226f1ebc6304d9e579613c072d935bb3ca5198e1317b8fc53decc494b6ea",
+          "recordCount": 223,
+          "sizeBytes": 8946,
+          "sha256": "00bc1bd02353eaa9e31d83777c1760b1aac71ca3b16668fcd20bb29eafd28721",
           "bbox": [
             -10.44917525,
             -38.1920562,
@@ -61,10 +61,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/al/tile_000.json.gz",
-              "recordCount": 220,
-              "sizeBytes": 8721,
-              "uncompressedBytes": 117318,
-              "sha256": "457c226f1ebc6304d9e579613c072d935bb3ca5198e1317b8fc53decc494b6ea",
+              "recordCount": 223,
+              "sizeBytes": 8946,
+              "uncompressedBytes": 118816,
+              "sha256": "00bc1bd02353eaa9e31d83777c1760b1aac71ca3b16668fcd20bb29eafd28721",
               "bbox": [
                 -10.44917525,
                 -38.1920562,
@@ -77,8 +77,8 @@
         {
           "regionCode": "AM",
           "recordCount": 809,
-          "sizeBytes": 30239,
-          "sha256": "08c9fc420b50ee980392838a3772fdda77aaea1c9f611ff1188adf33f8646852",
+          "sizeBytes": 30238,
+          "sha256": "1d05a5b9c51f0fa4594f1530950fcb2cb1bfcffafd9f082c0f8fb1f507c1c6fc",
           "bbox": [
             -9.18174585,
             -72.18425525,
@@ -89,9 +89,9 @@
             {
               "tilePath": "countries/br/am/tile_000.json.gz",
               "recordCount": 809,
-              "sizeBytes": 30239,
+              "sizeBytes": 30238,
               "uncompressedBytes": 464718,
-              "sha256": "08c9fc420b50ee980392838a3772fdda77aaea1c9f611ff1188adf33f8646852",
+              "sha256": "1d05a5b9c51f0fa4594f1530950fcb2cb1bfcffafd9f082c0f8fb1f507c1c6fc",
               "bbox": [
                 -9.18174585,
                 -72.18425525,
@@ -103,9 +103,9 @@
         },
         {
           "regionCode": "AP",
-          "recordCount": 242,
-          "sizeBytes": 9261,
-          "sha256": "cd4006e81d86807d994181194e31c6d7a966829f9f2e8dba44f1b4e7075611ac",
+          "recordCount": 243,
+          "sizeBytes": 9285,
+          "sha256": "fbbcb2971653c97d41fdac457562dce647d75f891526594cdf7b86b01df11e64",
           "bbox": [
             -1.0851861500000002,
             -54.75,
@@ -115,10 +115,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/ap/tile_000.json.gz",
-              "recordCount": 242,
-              "sizeBytes": 9261,
-              "uncompressedBytes": 142829,
-              "sha256": "cd4006e81d86807d994181194e31c6d7a966829f9f2e8dba44f1b4e7075611ac",
+              "recordCount": 243,
+              "sizeBytes": 9285,
+              "uncompressedBytes": 143390,
+              "sha256": "fbbcb2971653c97d41fdac457562dce647d75f891526594cdf7b86b01df11e64",
               "bbox": [
                 -1.0851861500000002,
                 -54.75,
@@ -130,9 +130,9 @@
         },
         {
           "regionCode": "BA",
-          "recordCount": 2520,
-          "sizeBytes": 84488,
-          "sha256": "0c8bfe5966a205354d22f9e062271c07f938a96c926d5d111362d8057eb626bc",
+          "recordCount": 2521,
+          "sizeBytes": 84563,
+          "sha256": "aea7be242578801b9aac5d7caab4a786fdeb2651cf5f9eea69775e0786b12a80",
           "bbox": [
             -18.233333333,
             -46.3042564,
@@ -142,10 +142,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/ba/tile_000.json.gz",
-              "recordCount": 2520,
-              "sizeBytes": 84488,
-              "uncompressedBytes": 1361244,
-              "sha256": "0c8bfe5966a205354d22f9e062271c07f938a96c926d5d111362d8057eb626bc",
+              "recordCount": 2521,
+              "sizeBytes": 84563,
+              "uncompressedBytes": 1361995,
+              "sha256": "aea7be242578801b9aac5d7caab4a786fdeb2651cf5f9eea69775e0786b12a80",
               "bbox": [
                 -18.233333333,
                 -46.3042564,
@@ -157,9 +157,9 @@
         },
         {
           "regionCode": "CE",
-          "recordCount": 1319,
-          "sizeBytes": 44533,
-          "sha256": "0c9061df845d760fb593b81140e455ce5505dcbaa64c5d2b7ef14726741b7ba1",
+          "recordCount": 1323,
+          "sizeBytes": 44739,
+          "sha256": "0e8dcf62fc4e5b8fe44d459d6ea4f0f045bd86d5f95df16b660bc49d575da2e0",
           "bbox": [
             -7.8313977,
             -41.292530400000004,
@@ -169,10 +169,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/ce/tile_000.json.gz",
-              "recordCount": 1319,
-              "sizeBytes": 44533,
-              "uncompressedBytes": 691034,
-              "sha256": "0c9061df845d760fb593b81140e455ce5505dcbaa64c5d2b7ef14726741b7ba1",
+              "recordCount": 1323,
+              "sizeBytes": 44739,
+              "uncompressedBytes": 693175,
+              "sha256": "0e8dcf62fc4e5b8fe44d459d6ea4f0f045bd86d5f95df16b660bc49d575da2e0",
               "bbox": [
                 -7.8313977,
                 -41.292530400000004,
@@ -185,8 +185,8 @@
         {
           "regionCode": "DF",
           "recordCount": 140,
-          "sizeBytes": 8100,
-          "sha256": "23b35ebe176e894b390807fe416bce2f2fa1df3cdec252a2d4ab0012eea6b447",
+          "sizeBytes": 8106,
+          "sha256": "e5f60909a447cb019c184b8d1a3643984e7541453ad40b22c8c5320ad29d96b3",
           "bbox": [
             -16.04293465,
             -48.229761550000006,
@@ -197,9 +197,9 @@
             {
               "tilePath": "countries/br/df/tile_000.json.gz",
               "recordCount": 140,
-              "sizeBytes": 8100,
+              "sizeBytes": 8106,
               "uncompressedBytes": 103428,
-              "sha256": "23b35ebe176e894b390807fe416bce2f2fa1df3cdec252a2d4ab0012eea6b447",
+              "sha256": "e5f60909a447cb019c184b8d1a3643984e7541453ad40b22c8c5320ad29d96b3",
               "bbox": [
                 -16.04293465,
                 -48.229761550000006,
@@ -212,8 +212,8 @@
         {
           "regionCode": "ES",
           "recordCount": 947,
-          "sizeBytes": 35915,
-          "sha256": "d450ff175545519ccc5f8b494ab01d99baecf36c3ab77f1533d6750540484b15",
+          "sizeBytes": 35916,
+          "sha256": "bb05780dca1cdd58744aa033739f86a4546dbca4041b0a631a76fd43f11cecfe",
           "bbox": [
             -21.210200300000004,
             -41.8751799,
@@ -224,9 +224,9 @@
             {
               "tilePath": "countries/br/es/tile_000.json.gz",
               "recordCount": 947,
-              "sizeBytes": 35915,
-              "uncompressedBytes": 520602,
-              "sha256": "d450ff175545519ccc5f8b494ab01d99baecf36c3ab77f1533d6750540484b15",
+              "sizeBytes": 35916,
+              "uncompressedBytes": 520609,
+              "sha256": "bb05780dca1cdd58744aa033739f86a4546dbca4041b0a631a76fd43f11cecfe",
               "bbox": [
                 -21.210200300000004,
                 -41.8751799,
@@ -238,25 +238,25 @@
         },
         {
           "regionCode": "GO",
-          "recordCount": 504,
-          "sizeBytes": 19954,
-          "sha256": "9b288abc95a0a29acf80dc973d1babd581b66f33b857aa9b22a5bdd85462537c",
+          "recordCount": 506,
+          "sizeBytes": 20068,
+          "sha256": "9a7a7a57507186563cf4e5ebe3530a28eefeb0cd45eea5d3598e85628a91577b",
           "bbox": [
             -19.4134922,
-            -52.92732600000001,
+            -53.03905090000001,
             -12.8315163,
             -46.12210335
           ],
           "tiles": [
             {
               "tilePath": "countries/br/go/tile_000.json.gz",
-              "recordCount": 504,
-              "sizeBytes": 19954,
-              "uncompressedBytes": 297619,
-              "sha256": "9b288abc95a0a29acf80dc973d1babd581b66f33b857aa9b22a5bdd85462537c",
+              "recordCount": 506,
+              "sizeBytes": 20068,
+              "uncompressedBytes": 298750,
+              "sha256": "9a7a7a57507186563cf4e5ebe3530a28eefeb0cd45eea5d3598e85628a91577b",
               "bbox": [
                 -19.4134922,
-                -52.92732600000001,
+                -53.03905090000001,
                 -12.8315163,
                 -46.12210335
               ]
@@ -265,9 +265,9 @@
         },
         {
           "regionCode": "MA",
-          "recordCount": 319,
-          "sizeBytes": 12936,
-          "sha256": "84e84a05fba5abc7ca1b2e9c4c63a164ee05ea1f0ac8b31cfda9e28b7b0112d6",
+          "recordCount": 321,
+          "sizeBytes": 12993,
+          "sha256": "27a63d9507fd7638fbdd52b3fba319734091b4918557b2df01a4e5e384690fc5",
           "bbox": [
             -10.169521600000001,
             -48.194907900000004,
@@ -277,10 +277,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/ma/tile_000.json.gz",
-              "recordCount": 319,
-              "sizeBytes": 12936,
-              "uncompressedBytes": 177497,
-              "sha256": "84e84a05fba5abc7ca1b2e9c4c63a164ee05ea1f0ac8b31cfda9e28b7b0112d6",
+              "recordCount": 321,
+              "sizeBytes": 12993,
+              "uncompressedBytes": 178455,
+              "sha256": "27a63d9507fd7638fbdd52b3fba319734091b4918557b2df01a4e5e384690fc5",
               "bbox": [
                 -10.169521600000001,
                 -48.194907900000004,
@@ -292,9 +292,9 @@
         },
         {
           "regionCode": "MG",
-          "recordCount": 2813,
-          "sizeBytes": 104454,
-          "sha256": "354cdb5e747578fed019d8b14739552395c1258c8782bd7cfcf3cdad0f21da58",
+          "recordCount": 2823,
+          "sizeBytes": 105061,
+          "sha256": "aa33c17c8e89fc85872656f35969e877364e8931f1812ba58670fca4afceabba",
           "bbox": [
             -22.9047449,
             -50.810194100000004,
@@ -304,10 +304,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/mg/tile_000.json.gz",
-              "recordCount": 2813,
-              "sizeBytes": 104454,
-              "uncompressedBytes": 1555706,
-              "sha256": "354cdb5e747578fed019d8b14739552395c1258c8782bd7cfcf3cdad0f21da58",
+              "recordCount": 2823,
+              "sizeBytes": 105061,
+              "uncompressedBytes": 1561433,
+              "sha256": "aa33c17c8e89fc85872656f35969e877364e8931f1812ba58670fca4afceabba",
               "bbox": [
                 -22.9047449,
                 -50.810194100000004,
@@ -319,9 +319,9 @@
         },
         {
           "regionCode": "MS",
-          "recordCount": 341,
-          "sizeBytes": 13331,
-          "sha256": "d7328aa1015731981fd70643f6a6e2217d7bbe5721ad44056d796fe4e11e93fb",
+          "recordCount": 343,
+          "sizeBytes": 13441,
+          "sha256": "27e33869de541f792918ff410aa1594ab6f8a33b29ab764742bed582649d0542",
           "bbox": [
             -24.048923600000002,
             -58.16532255,
@@ -331,10 +331,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/ms/tile_000.json.gz",
-              "recordCount": 341,
-              "sizeBytes": 13331,
-              "uncompressedBytes": 198757,
-              "sha256": "d7328aa1015731981fd70643f6a6e2217d7bbe5721ad44056d796fe4e11e93fb",
+              "recordCount": 343,
+              "sizeBytes": 13441,
+              "uncompressedBytes": 199777,
+              "sha256": "27e33869de541f792918ff410aa1594ab6f8a33b29ab764742bed582649d0542",
               "bbox": [
                 -24.048923600000002,
                 -58.16532255,
@@ -346,9 +346,9 @@
         },
         {
           "regionCode": "MT",
-          "recordCount": 597,
-          "sizeBytes": 24946,
-          "sha256": "b2f2c40812f5b2c8a8e5ca459f8a9acda370bd5234924edda527d248204e36eb",
+          "recordCount": 599,
+          "sizeBytes": 25141,
+          "sha256": "c7e2abfb94e09b870e47dbaa25d61342786afe36cad2e87e39c212981d6d331a",
           "bbox": [
             -17.970259300000002,
             -61.39481175,
@@ -358,10 +358,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/mt/tile_000.json.gz",
-              "recordCount": 597,
-              "sizeBytes": 24946,
-              "uncompressedBytes": 365115,
-              "sha256": "b2f2c40812f5b2c8a8e5ca459f8a9acda370bd5234924edda527d248204e36eb",
+              "recordCount": 599,
+              "sizeBytes": 25141,
+              "uncompressedBytes": 366400,
+              "sha256": "c7e2abfb94e09b870e47dbaa25d61342786afe36cad2e87e39c212981d6d331a",
               "bbox": [
                 -17.970259300000002,
                 -61.39481175,
@@ -373,9 +373,9 @@
         },
         {
           "regionCode": "PA",
-          "recordCount": 1142,
-          "sizeBytes": 41862,
-          "sha256": "526b4a500642006acddbc2602cdc2552d7142759062cf0f9bcf6cc04b3a1ae2d",
+          "recordCount": 1143,
+          "sizeBytes": 41950,
+          "sha256": "474b48bd1c1fc07dcf7b8480ed49174fa5fd566eab63b071b4e1c18e80982307",
           "bbox": [
             -9.5579079,
             -58.593317500000005,
@@ -385,10 +385,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/pa/tile_000.json.gz",
-              "recordCount": 1142,
-              "sizeBytes": 41862,
-              "uncompressedBytes": 662407,
-              "sha256": "526b4a500642006acddbc2602cdc2552d7142759062cf0f9bcf6cc04b3a1ae2d",
+              "recordCount": 1143,
+              "sizeBytes": 41950,
+              "uncompressedBytes": 662911,
+              "sha256": "474b48bd1c1fc07dcf7b8480ed49174fa5fd566eab63b071b4e1c18e80982307",
               "bbox": [
                 -9.5579079,
                 -58.593317500000005,
@@ -401,8 +401,8 @@
         {
           "regionCode": "PB",
           "recordCount": 822,
-          "sizeBytes": 28965,
-          "sha256": "54a3cd37c5af43c9bb3efc67606eac7e165f9af2eb6c778abb5b8f1b5def92de",
+          "sizeBytes": 28961,
+          "sha256": "1aa1116dc6f9080e1c2cebc94eb57ac1cc1be322fc0b4ebea87222cde835778e",
           "bbox": [
             -8.14395445,
             -38.6800289,
@@ -413,9 +413,9 @@
             {
               "tilePath": "countries/br/pb/tile_000.json.gz",
               "recordCount": 822,
-              "sizeBytes": 28965,
-              "uncompressedBytes": 433204,
-              "sha256": "54a3cd37c5af43c9bb3efc67606eac7e165f9af2eb6c778abb5b8f1b5def92de",
+              "sizeBytes": 28961,
+              "uncompressedBytes": 433188,
+              "sha256": "1aa1116dc6f9080e1c2cebc94eb57ac1cc1be322fc0b4ebea87222cde835778e",
               "bbox": [
                 -8.14395445,
                 -38.6800289,
@@ -427,9 +427,9 @@
         },
         {
           "regionCode": "PE",
-          "recordCount": 798,
-          "sizeBytes": 32407,
-          "sha256": "338fb9d24bdc9646488dc7101abae4e32dbd334c1b729301c91dcea7ba1d477d",
+          "recordCount": 802,
+          "sizeBytes": 32573,
+          "sha256": "c9f35788f5fa20feb2bcbbb7101ab55a3da7ef08952bda2aa403da5de65e26a6",
           "bbox": [
             -9.47993245,
             -41.081056700000005,
@@ -439,10 +439,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/pe/tile_000.json.gz",
-              "recordCount": 798,
-              "sizeBytes": 32407,
-              "uncompressedBytes": 457165,
-              "sha256": "338fb9d24bdc9646488dc7101abae4e32dbd334c1b729301c91dcea7ba1d477d",
+              "recordCount": 802,
+              "sizeBytes": 32573,
+              "uncompressedBytes": 459203,
+              "sha256": "c9f35788f5fa20feb2bcbbb7101ab55a3da7ef08952bda2aa403da5de65e26a6",
               "bbox": [
                 -9.47993245,
                 -41.081056700000005,
@@ -455,8 +455,8 @@
         {
           "regionCode": "PI",
           "recordCount": 508,
-          "sizeBytes": 17634,
-          "sha256": "9646059080b1e8b5ce77d2f03fe618892a3863fbdf9b88f142cd5339b8f826ca",
+          "sizeBytes": 17640,
+          "sha256": "46bfe859b7f989fee8865ff3bca577bb8260445b1833bef5b87e914a91016db1",
           "bbox": [
             -10.816430400000002,
             -45.923220400000005,
@@ -467,9 +467,9 @@
             {
               "tilePath": "countries/br/pi/tile_000.json.gz",
               "recordCount": 508,
-              "sizeBytes": 17634,
-              "uncompressedBytes": 281668,
-              "sha256": "9646059080b1e8b5ce77d2f03fe618892a3863fbdf9b88f142cd5339b8f826ca",
+              "sizeBytes": 17640,
+              "uncompressedBytes": 281676,
+              "sha256": "46bfe859b7f989fee8865ff3bca577bb8260445b1833bef5b87e914a91016db1",
               "bbox": [
                 -10.816430400000002,
                 -45.923220400000005,
@@ -482,8 +482,8 @@
         {
           "regionCode": "PR",
           "recordCount": 1836,
-          "sizeBytes": 73090,
-          "sha256": "f0f552d9ab71b2b78af60b4a30ae35eb1ede8ebe6e56a139b31bce4338550e23",
+          "sizeBytes": 73022,
+          "sha256": "4f66689fc96aabd1de9fc1e7ad681c66b68eeaf8296d2219c9abd72762a940b6",
           "bbox": [
             -26.6956604,
             -54.60166825,
@@ -494,9 +494,9 @@
             {
               "tilePath": "countries/br/pr/tile_000.json.gz",
               "recordCount": 1836,
-              "sizeBytes": 73090,
-              "uncompressedBytes": 1127948,
-              "sha256": "f0f552d9ab71b2b78af60b4a30ae35eb1ede8ebe6e56a139b31bce4338550e23",
+              "sizeBytes": 73022,
+              "uncompressedBytes": 1127877,
+              "sha256": "4f66689fc96aabd1de9fc1e7ad681c66b68eeaf8296d2219c9abd72762a940b6",
               "bbox": [
                 -26.6956604,
                 -54.60166825,
@@ -508,9 +508,9 @@
         },
         {
           "regionCode": "RJ",
-          "recordCount": 2516,
-          "sizeBytes": 111106,
-          "sha256": "4bbe30bf9ec5ca2629a71015c7c20db211b7493ae84a010939f0b251d3acbead",
+          "recordCount": 2523,
+          "sizeBytes": 111419,
+          "sha256": "3d8915201b30b498c0df79320763660e1acceafef0e8cda8e7063b60ef14555e",
           "bbox": [
             -23.3624221,
             -44.821851,
@@ -520,10 +520,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/rj/tile_000.json.gz",
-              "recordCount": 2516,
-              "sizeBytes": 111106,
-              "uncompressedBytes": 1732841,
-              "sha256": "4bbe30bf9ec5ca2629a71015c7c20db211b7493ae84a010939f0b251d3acbead",
+              "recordCount": 2523,
+              "sizeBytes": 111419,
+              "uncompressedBytes": 1737026,
+              "sha256": "3d8915201b30b498c0df79320763660e1acceafef0e8cda8e7063b60ef14555e",
               "bbox": [
                 -23.3624221,
                 -44.821851,
@@ -536,8 +536,8 @@
         {
           "regionCode": "RN",
           "recordCount": 300,
-          "sizeBytes": 13508,
-          "sha256": "0149a04e6ec7db4527e408c4e8dace4e32ee47c524bc1178aac014e2b42601e4",
+          "sizeBytes": 13449,
+          "sha256": "dc9a34fddeb798676040747dc407e2856e7965089e026e11718202bf8e665281",
           "bbox": [
             -6.940720600000001,
             -38.36145635,
@@ -548,9 +548,9 @@
             {
               "tilePath": "countries/br/rn/tile_000.json.gz",
               "recordCount": 300,
-              "sizeBytes": 13508,
+              "sizeBytes": 13449,
               "uncompressedBytes": 166366,
-              "sha256": "0149a04e6ec7db4527e408c4e8dace4e32ee47c524bc1178aac014e2b42601e4",
+              "sha256": "dc9a34fddeb798676040747dc407e2856e7965089e026e11718202bf8e665281",
               "bbox": [
                 -6.940720600000001,
                 -38.36145635,
@@ -562,9 +562,9 @@
         },
         {
           "regionCode": "RO",
-          "recordCount": 240,
-          "sizeBytes": 9414,
-          "sha256": "e88335aeb58655de03ed1ca744d420a837c7a10b560436fb50aba7f1a476cfd1",
+          "recordCount": 241,
+          "sizeBytes": 9505,
+          "sha256": "0602e0ec7f94641d43d02e7edd7522f643f540c8d5a156d9d39dd6a9b5846c08",
           "bbox": [
             -13.647819300000002,
             -65.38816405,
@@ -574,10 +574,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/ro/tile_000.json.gz",
-              "recordCount": 240,
-              "sizeBytes": 9414,
-              "uncompressedBytes": 136760,
-              "sha256": "e88335aeb58655de03ed1ca744d420a837c7a10b560436fb50aba7f1a476cfd1",
+              "recordCount": 241,
+              "sizeBytes": 9505,
+              "uncompressedBytes": 137248,
+              "sha256": "0602e0ec7f94641d43d02e7edd7522f643f540c8d5a156d9d39dd6a9b5846c08",
               "bbox": [
                 -13.647819300000002,
                 -65.38816405,
@@ -590,8 +590,8 @@
         {
           "regionCode": "RR",
           "recordCount": 247,
-          "sizeBytes": 10212,
-          "sha256": "e9c8aa69d17a3ad870194ee3826072d535e8d9512c4b032c622c4a8b9071291e",
+          "sizeBytes": 10213,
+          "sha256": "bb499f724091b7cf5b926ea26f3e326b597e2f4905dfb976501eb6bb8a38d2cc",
           "bbox": [
             -0.9160911500000001,
             -64.7085553,
@@ -602,9 +602,9 @@
             {
               "tilePath": "countries/br/rr/tile_000.json.gz",
               "recordCount": 247,
-              "sizeBytes": 10212,
+              "sizeBytes": 10213,
               "uncompressedBytes": 141793,
-              "sha256": "e9c8aa69d17a3ad870194ee3826072d535e8d9512c4b032c622c4a8b9071291e",
+              "sha256": "bb499f724091b7cf5b926ea26f3e326b597e2f4905dfb976501eb6bb8a38d2cc",
               "bbox": [
                 -0.9160911500000001,
                 -64.7085553,
@@ -616,9 +616,9 @@
         },
         {
           "regionCode": "RS",
-          "recordCount": 1720,
-          "sizeBytes": 66816,
-          "sha256": "10589594a9e3aedea86d78de64476a32e22940f2189308d856fb303a3d7b5661",
+          "recordCount": 1722,
+          "sizeBytes": 66972,
+          "sha256": "d57aa01154d2eb38742b2663859f45cb2b72ad28a4cf9b8b93dcb89bb9b5a7f7",
           "bbox": [
             -33.743283000000005,
             -57.62595,
@@ -628,10 +628,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/rs/tile_000.json.gz",
-              "recordCount": 1720,
-              "sizeBytes": 66816,
-              "uncompressedBytes": 939442,
-              "sha256": "10589594a9e3aedea86d78de64476a32e22940f2189308d856fb303a3d7b5661",
+              "recordCount": 1722,
+              "sizeBytes": 66972,
+              "uncompressedBytes": 940605,
+              "sha256": "d57aa01154d2eb38742b2663859f45cb2b72ad28a4cf9b8b93dcb89bb9b5a7f7",
               "bbox": [
                 -33.743283000000005,
                 -57.62595,
@@ -643,9 +643,9 @@
         },
         {
           "regionCode": "SC",
-          "recordCount": 1944,
-          "sizeBytes": 71483,
-          "sha256": "c4c4ba727ee65d8722e23d4a6f4653fdefc34aa46a9b3df02a0911e8bed4e279",
+          "recordCount": 1960,
+          "sizeBytes": 72291,
+          "sha256": "5ebe4a03c531c83b002d6aa915b763300fe8914987362e94d72de4a6bfe06e33",
           "bbox": [
             -29.349291700000002,
             -53.78458615,
@@ -655,10 +655,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/sc/tile_000.json.gz",
-              "recordCount": 1944,
-              "sizeBytes": 71483,
-              "uncompressedBytes": 1112431,
-              "sha256": "c4c4ba727ee65d8722e23d4a6f4653fdefc34aa46a9b3df02a0911e8bed4e279",
+              "recordCount": 1960,
+              "sizeBytes": 72291,
+              "uncompressedBytes": 1122538,
+              "sha256": "5ebe4a03c531c83b002d6aa915b763300fe8914987362e94d72de4a6bfe06e33",
               "bbox": [
                 -29.349291700000002,
                 -53.78458615,
@@ -672,7 +672,7 @@
           "regionCode": "SE",
           "recordCount": 206,
           "sizeBytes": 8278,
-          "sha256": "39dca003ca157a4fd6cc12037fa6e2b0e619969b9d13e9caa9ee8025dd5b366f",
+          "sha256": "8e95e8b7cc348957a887d0d010d9840b8d960e07074dcfa5d2c6e08fc6ce153d",
           "bbox": [
             -11.500351550000001,
             -38.187982950000006,
@@ -685,7 +685,7 @@
               "recordCount": 206,
               "sizeBytes": 8278,
               "uncompressedBytes": 108372,
-              "sha256": "39dca003ca157a4fd6cc12037fa6e2b0e619969b9d13e9caa9ee8025dd5b366f",
+              "sha256": "8e95e8b7cc348957a887d0d010d9840b8d960e07074dcfa5d2c6e08fc6ce153d",
               "bbox": [
                 -11.500351550000001,
                 -38.187982950000006,
@@ -697,9 +697,9 @@
         },
         {
           "regionCode": "SP",
-          "recordCount": 3048,
-          "sizeBytes": 136074,
-          "sha256": "14505e133e254a82818a483477e92aaac681ec9f3fca96e5efc6daaab90a6679",
+          "recordCount": 3066,
+          "sizeBytes": 137040,
+          "sha256": "a771aaf94887117c7d942c83773a968e911e35fb0937a37bc57c0f612077a650",
           "bbox": [
             -25.24,
             -53.0778909,
@@ -709,10 +709,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/sp/tile_000.json.gz",
-              "recordCount": 3048,
-              "sizeBytes": 136074,
-              "uncompressedBytes": 1933919,
-              "sha256": "14505e133e254a82818a483477e92aaac681ec9f3fca96e5efc6daaab90a6679",
+              "recordCount": 3066,
+              "sizeBytes": 137040,
+              "uncompressedBytes": 1944288,
+              "sha256": "a771aaf94887117c7d942c83773a968e911e35fb0937a37bc57c0f612077a650",
               "bbox": [
                 -25.24,
                 -53.0778909,
@@ -724,9 +724,9 @@
         },
         {
           "regionCode": "TO",
-          "recordCount": 148,
-          "sizeBytes": 6924,
-          "sha256": "576882391297b7c350cacdee1e1c3ace7cdb1e1b00956dc9f7c2fd9313fcbdb6",
+          "recordCount": 150,
+          "sizeBytes": 7024,
+          "sha256": "93cb3e7ce1b69c5497f64e4054cbdbc15825fbdc7209d52ef912246a2f46760b",
           "bbox": [
             -13.414980600000002,
             -50.416666666,
@@ -736,10 +736,10 @@
           "tiles": [
             {
               "tilePath": "countries/br/to/tile_000.json.gz",
-              "recordCount": 148,
-              "sizeBytes": 6924,
-              "uncompressedBytes": 85556,
-              "sha256": "576882391297b7c350cacdee1e1c3ace7cdb1e1b00956dc9f7c2fd9313fcbdb6",
+              "recordCount": 150,
+              "sizeBytes": 7024,
+              "uncompressedBytes": 86652,
+              "sha256": "93cb3e7ce1b69c5497f64e4054cbdbc15825fbdc7209d52ef912246a2f46760b",
               "bbox": [
                 -13.414980600000002,
                 -50.416666666,
